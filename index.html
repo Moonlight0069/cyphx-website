@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYPHX | Cyber Club</title>
+    <style>
+        body { margin: 0; background: #000; color: white; font-family: Arial, sans-serif; }
+        nav { position: fixed; top: 0; width: 100%; background: linear-gradient(to right, #000, #4a148c); padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: bold; background: linear-gradient(90deg, #9c27b0, #4a148c); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { color: white; text-decoration: none; }
+        .section { padding: 80px 20px; min-height: 100vh; }
+        .hero { text-align: center; padding-top: 100px; }
+        .hero h1 { font-size: 48px; background: linear-gradient(90deg, #9c27b0, #4a148c); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .hero p { font-size: 20px; margin: 20px 0; }
+        .btn { display: inline-block; padding: 10px 20px; margin: 0 10px; border-radius: 50px; text-decoration: none; color: white; }
+        .btn-primary { background: #6b21a8; }
+        .btn-secondary { border: 1px solid #a855f7; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 40px 0; }
+        .card { background: rgba(26, 0, 51, 0.7); border: 1px solid rgba(156, 39, 176, 0.3); border-radius: 8px; padding: 20px; text-align: center; }
+        .skills { max-width: 768px; margin: 0 auto; }
+        .skill { margin-bottom: 20px; }
+        .skill-bar { width: 100%; height: 10px; background: #374151; border-radius: 5px; margin-top: 5px; }
+        .skill-fill { height: 100%; background: #9333ea; border-radius: 5px; }
+        .about-card { background: rgba(26, 0, 51, 0.7); border: 1px solid rgba(156, 39, 176, 0.3); border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+        footer { background: linear-gradient(to right, #000, #4a148c); padding: 20px; text-align: center; color: #c084fc; }
+        @media (max-width: 768px) { .nav-links { flex-direction: column; gap: 10px; } .hero h1 { font-size: 32px; } .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">CYPHX</div>
+        <div class="nav-links">
+            <a href="#members">Members</a>
+            <a href="#media">Media</a>
+            <a href="#skills">Skills</a>
+            <a href="#about">About Us</a>
+        </div>
+    </nav>
+
+    <section class="section hero" id="home">
+        <h1>CYPHX</h1>
+        <p>The nexus of cyber innovation and digital excellence</p>
+        <a href="#members" class="btn btn-primary">Explore</a>
+        <a href="#about" class="btn btn-secondary">Learn More</a>
+    </section>
+
+    <section class="section" id="members">
+        <h2 style="text-align: center; font-size: 36px; background: linear-gradient(90deg, #9c27b0, #4a148c); -webkit-background-clip: text; background-clip: text; color: transparent;">Our Members</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Mastour Nour El Houda</h3>
+                <p>Tech Lead</p>
+            </div>
+            <div class="card">
+                <h3>Anas Ezzine</h3>
+                <p>Tech Coordinator</p>
+            </div>
+            <div class="card">
+                <h3>Fatima ID ALi</h3>
+                <p>Event Lead</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="media">
+        <h2 style="text-align: center; font-size: 36px; background: linear-gradient(90deg, #9c27b0, #4a148c); -webkit-background-clip: text; background-clip: text; color: transparent;">Media</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Cyber Talks</h3>
+                <p>Our latest discussions on cybersecurity trends</p>
+            </div>
+            <div class="card">
+                <h3>Event Gallery</h3>
+                <p>Moments from our meetups and hackathons</p>
+            </div>
+            <div class="card">
+                <h3>Podcasts</h3>
+                <p>Deep dives into tech topics with our experts</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="skills">
+        <h2 style="text-align: center; font-size: 36px; background: linear-gradient(90deg, #9c27b0, #4a148c); -webkit-background-clip: text; background-clip: text; color: transparent;">Our Skills</h2>
+        <div class="skills">
+            <div class="skill"><div style="display: flex; justify-content: space-between;"><span>HTML</span><span>95%</span></div><div class="skill-bar"><div class="skill-fill" style="width: 95%;"></div></div></div>
+            <div class="skill"><div style="display: flex; justify-content: space-between;"><span>CSS</span><span>90%</span></div><div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div></div>
+            <div class="skill"><div style="display: flex; justify-content: space-between;"><span>JavaScript</span><span>85%</span></div><div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div></div>
+            <div class="skill"><div style="display: flex; justify-content: space-between;"><span>React</span><span>80%</span></div><div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div></div>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <h2 style="text-align: center; font-size: 36px; background: linear-gradient(90deg, #9c27b0, #4a148c); -webkit-background-clip: text; background-clip: text; color: transparent;">About Us</h2>
+        <div class="about-card">
+            <h3>Our Mission</h3>
+            <p>CYPHX is a collective of cyber enthusiasts, developers, and innovators dedicated to pushing the boundaries of digital technology. We believe in the power of collaboration to solve complex problems and create cutting-edge solutions. Our mission is to foster a community where knowledge is shared freely, skills are honed to perfection, and innovation knows no bounds.</p>
+        </div>
+        <div class="about-card">
+            <h3>Join Us</h3>
+            <p>Interested in becoming part of CYPHX? We're always looking for passionate individuals who want to make an impact in the digital world.</p>
+            <a href="#" class="btn btn-primary">Apply Now</a>
+            <a href="#" class="btn btn-secondary">Contact Us</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo">CYPHX</div>
+        <p>&copy; 2023 CYPHX. All rights reserved.</p>
+    </footer>
+</body>
+</html>
